@@ -1,0 +1,1 @@
+nmap://navigation?dlat=36.358413&dlng=127.336515&dname=%EB%A7%8C%EC%88%98%EB%B6%88%EA%B3%A0%EA%B8%B0&appname=com.example.myapp
